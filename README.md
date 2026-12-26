@@ -13,9 +13,7 @@
   <a href="https://vas.sh/join"><img src="https://img.shields.io/badge/Free_AI_session,_Tuesdays_9pm_SGT-e29e44?style=for-the-badge" alt="Free AI session, Tuesdays 9pm SGT"></a>
 </p>
 
-That garden is **[Biskt](https://alpha.biskt.ai)**, a small team of AI agents that lives on your own computer or server. You chat with them, they do the work, and they ask before anything risky. It's in alpha, and you can [join the waitlist](https://alpha.biskt.ai).
-
-## <img src="assets/crew/chippy.svg" width="34" align="top" alt=""> Things I've built
+## <img src="assets/crew/builder.svg" width="34" align="top" alt=""> Things I've built
 
 <table>
   <tr>
@@ -65,4 +63,4 @@ That garden is **[Biskt](https://alpha.biskt.ai)**, a small team of AI agents th
 
 The rest are on [vas.sh/research](https://vas.sh/research).
 
-<img src="assets/parade.svg" width="100%" alt="The Biskt crew hopping along after a rolling cookie">
+<img src="assets/parade.svg" width="100%" alt="Small pastry bots hopping along after a rolling cookie">

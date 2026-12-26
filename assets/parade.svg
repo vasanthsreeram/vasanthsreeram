@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="170" viewBox="0 0 1200 170"><title>The Biskt crew chasing a cookie</title><style>.p{animation:p 17s linear -7s infinite}@keyframes p{from{transform:translateX(-60px)}to{transform:translateX(2260px)}}
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="170" viewBox="0 0 1200 170"><title>Pastry bots chasing a cookie</title><style>.p{animation:p 17s linear -7s infinite}@keyframes p{from{transform:translateX(-60px)}to{transform:translateX(2260px)}}
 .h{animation:h .56s infinite;transform-box:fill-box;transform-origin:50% 100%}@keyframes h{0%,100%{transform:scale(1.07,.92);animation-timing-function:cubic-bezier(.2,.7,.4,1)}50%{transform:translateY(-34px) rotate(4deg) scale(.97,1.05);animation-timing-function:cubic-bezier(.5,0,.8,.6)}}
 .s{animation:s .56s infinite ease-in-out;transform-box:fill-box;transform-origin:center}@keyframes s{50%{transform:scale(.6)}}
 .r{animation:r 1.55s linear infinite}@keyframes r{to{transform:rotate(360deg)}}
