@@ -44,7 +44,7 @@ That garden is **[Biskt](https://alpha.biskt.ai)**, a small team of AI agents th
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/vasanthsreeram/fpsbench"><img src="assets/fpsbench.webp" width="100%" alt="First-person frames from fpsbench matches"></a>
+      <a href="https://github.com/vasanthsreeram/fpsbench"><img src="assets/fpsbench-3d.webp" width="100%" alt="A 3D match and a practice range round from fpsbench"></a>
       <h3><a href="https://github.com/vasanthsreeram/fpsbench">fpsbench</a></h3>
       A benchmark that drops AI decision models into a small 3D arena, where being slow costs lives.
     </td>
